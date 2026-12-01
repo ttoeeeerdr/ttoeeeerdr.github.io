@@ -107,12 +107,6 @@ Haosong Peng\*, <strong><u>Xiangyang Liu</u></strong>\*, Zhengshen Zhang, Yunfen
 
 </div>
 
-# 🌐 Languages
-
-- Mandarin: native
-- English: IELTS 6.0; CET-4 492
-
-
 <span class="anchor" id="contact"></span>
 
 # ✉️ Contact
