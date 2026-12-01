@@ -6,16 +6,16 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Peng Haosong | 彭皓崧"
-description              : "Focusing on Embodied Intelligence and 3D Vision."
-url                      : "https://livioni.github.io"
-repository               : "Livioni/Livioni.github.io"
+title                    : "Xiangyang Liu | 刘向阳"
+description              : "Research in Embodied Intelligence."
+url                      : "https://ttoeeeerdr.github.io"
+repository               : "ttoeeeerdr/ttoeeeerdr.github.io"
 google_scholar_stats_use_cdn : false
 
 # Google Analytics 4: private reports at https://analytics.google.com/
 # Set your G-XXXXXXXXXX measurement ID to enable production tracking.
 # Setup and verification: docs/analytics-setup.md
-google_analytics_id      : "G-QKNES56DGW"
+google_analytics_id      : ""
 
 # SEO Related
 google_site_verification :  # get google_site_verification from https://search.google.com/search-console/about
@@ -24,14 +24,14 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Peng Haosong"
-  avatar           : "images/livion.png"
-  bio              : "Hong Kong University of Science and Technology"
-  location         : "Hong Kong SAR, China"
+  name             : "Xiangyang Liu / 刘向阳"
+  avatar           : "images/xiangyang.svg"
+  bio              : "Beijing Institute of Technology"
+  location         : "Beijing, China"
   employer         :
   pubmed           : 
-  googlescholar    : "https://scholar.google.com/citations?user=eJbzTawAAAAJ&hl=en"
-  email            : "livion_i@icloud.com"
+  googlescholar    : ""
+  email            : "wardveckerfd22@gmail.com"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
@@ -40,7 +40,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "livioni"
+  github           : "ttoeeeerdr"
   google_plus      :
   keybase          :
   instagram        :
@@ -48,14 +48,14 @@ author:
   lastfm           :
   linkedin         : # e.g., "linkedin username"
   dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
-  orcid            : "https://orcid.org/0000-0003-2105-0990"
-  cv               : "/resources/HaosongPengCV.pdf"
+  orcid            : ""
+  cv               : ""
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  x                : livion14565249
+  x                : ""
   vine             :
   weibo            :
   xing             :
