@@ -41,29 +41,43 @@ I am **Xiangyang Liu (刘向阳)**, a master's student at [Beijing Institute of 
 
 # 📝 Publications
 
-* denotes equal contribution. Both works are preprints.
+## 📜 Articles & Manuscripts (\* denotes equal contribution)
 
-<div class="paper-box"><div class="paper-box-image"><div><div class="badge">Preprint · 2026</div><img src="images/geoalign-summary.svg" alt="GeoAlign: RGB observations, geometric distillation and robot manipulation" width="100%"></div></div><div class="paper-box-text" markdown="1">
+### Selected Papers
+
+<div class="paper-box">
+<div class="paper-box-image"><div class="paper-media-frame"><div class="badge">arXiv · 2026</div><video class="paper-media" autoplay muted loop playsinline controls preload="metadata" poster="images/geoalign-summary.svg" aria-label="GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation video"><source src="resources/videos/GeoAlign.mp4" type="video/mp4"></video></div></div>
+<div class="paper-box-text" markdown="1">
 
 **[GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation](https://arxiv.org/abs/2611.35867)**
 
-**Xiangyang Liu***, Haosong Peng, Sicheng Tian, Shuhan Zhao, Wenchao Xu, Yufeng Zhan, Yuanqing Xia
+---
 
-A lightweight framework that distills geometric priors from VGGT and aligns them with semantic features through Dual-Gated Cross-Attention for real-time, RGB-based bimanual manipulation.
+<strong><u>Xiangyang Liu</u></strong>\*, Haosong Peng, Sicheng Tian, Shuhan Zhao, Wenchao Xu, Yufeng Zhan, Yuanqing Xia
 
-[Paper](https://arxiv.org/abs/2611.35867) · [PDF](https://arxiv.org/pdf/2611.35867)
+---
+
+<nav class="paper-links" aria-label="Paper resources">
+<a class="paper-link" href="https://arxiv.org/abs/2611.35867" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-alt" aria-hidden="true"></i><span>Paper</span></a><a class="paper-link" href="https://arxiv.org/pdf/2611.35867" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>PDF</span></a><a class="paper-link" href="resources/videos/GeoAlign.mp4" target="_blank" rel="noopener noreferrer"><i class="fas fa-play-circle" aria-hidden="true"></i><span>Video</span></a>
+</nav>
 
 </div></div>
 
-<div class="paper-box"><div class="paper-box-image"><div><div class="badge">Preprint · 2026</div><img src="images/tcp4d.png" alt="TCP4D tracking and generation overview" width="100%"></div></div><div class="paper-box-text" markdown="1">
+<div class="paper-box">
+<div class="paper-box-image"><div class="paper-media-frame"><div class="badge">arXiv · 2026</div><video class="paper-media" autoplay muted loop playsinline controls preload="metadata" poster="images/tcp4d.png" aria-label="TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation video"><source src="resources/videos/TCP4D.mp4" type="video/mp4"></video></div></div>
+<div class="paper-box-text" markdown="1">
 
 **[TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation](https://arxiv.org/abs/2611.23143)**
 
-Haosong Peng*, **Xiangyang Liu***, Zhengshen Zhang, Yunfeng Fan, Tianyu Qi, Xin Xia, Yufeng Zhan, Wenchao Xu
+---
 
-A unified model for tool-center-point tracking and trajectory generation from monocular RGB video, connecting 4D reconstruction, pose estimation, and future action prediction.
+Haosong Peng\*, <strong><u>Xiangyang Liu</u></strong>\*, Zhengshen Zhang, Yunfeng Fan, Tianyu Qi, Xin Xia, Yufeng Zhan, Wenchao Xu
 
-[Paper](https://arxiv.org/abs/2611.23143) · [Project](https://livioni.github.io/TCP4D/) · [Code](https://github.com/Livioni/TCP4D)
+---
+
+<nav class="paper-links" aria-label="Paper resources">
+<a class="paper-link" href="https://arxiv.org/abs/2611.23143" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-alt" aria-hidden="true"></i><span>Paper</span></a><a class="paper-link" href="https://livioni.github.io/TCP4D/" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe" aria-hidden="true"></i><span>Homepage</span></a><a class="paper-link" href="https://github.com/Livioni/TCP4D" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i><span>Code</span></a><a class="paper-link" href="https://huggingface.co/collections/HarrisonPENG/tcp4d-datasets-and-benchmark" target="_blank" rel="noopener noreferrer"><i class="fas fa-database" aria-hidden="true"></i><span>Dataset</span></a><a class="paper-link" href="https://huggingface.co/datasets/HarrisonPENG/TCP4D-Benchmark" target="_blank" rel="noopener noreferrer"><i class="fas fa-database" aria-hidden="true"></i><span>Benchmark</span></a><a class="paper-link" href="https://huggingface.co/collections/HarrisonPENG/tcp-4d-models" target="_blank" rel="noopener noreferrer"><i class="fas fa-cube" aria-hidden="true"></i><span>Model</span></a>
+</nav>
 
 </div></div>
 
