@@ -30,7 +30,7 @@ author:
   location         : "Beijing, China"
   employer         :
   pubmed           : 
-  googlescholar    : ""
+  googlescholar    : "https://scholar.google.com/citations?user=IyWc1fkAAAAJ&hl=en"
   email            : "wardveckerfd22@gmail.com"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
@@ -48,7 +48,7 @@ author:
   lastfm           :
   linkedin         : # e.g., "linkedin username"
   dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
-  orcid            : ""
+  orcid            : "https://orcid.org/0009-0007-2275-9674"
   cv               : ""
   pinterest        :
   soundcloud       :
