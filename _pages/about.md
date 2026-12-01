@@ -12,11 +12,7 @@ redirect_from:
 
 <div class="about-summary" markdown="1">
 
-I am **Xiangyang Liu (刘向阳)**, a master's student at the School of Automation, [Beijing Institute of Technology](https://www.bit.edu.cn/), advised by [Prof. Yufeng Zhan](https://ray-zhan.github.io/). I received my B.Eng. in Artificial Intelligence from [Shandong University](https://www.sdu.edu.cn/) in 2025.
-
-My research focuses on **Embodied Intelligence**, particularly **robotic manipulation, 3D vision, and vision-language-action models**. My recent work explores how geometric priors can support real-time manipulation (**GeoAlign**), and how robot actions can be tracked and generated from visual observations (**TCP4D**).
-
-I am interested in connecting visual representations with robot actions and evaluating these methods through real-world deployment. For research discussions, feel free to [email me](mailto:wardveckerfd22@gmail.com).
+I am currently a master's student at the School of Automation, [Beijing Institute of Technology](https://www.bit.edu.cn/), supervised by [Prof. Yufeng Zhan](https://ray-zhan.github.io/). Before that, I received my B.Eng. degree in Artificial Intelligence from [Shandong University](https://www.sdu.edu.cn/). My research interests include **Embodied Intelligence, Robotic Manipulation, and 3D Vision**.
 
 </div>
 
@@ -26,9 +22,9 @@ I am interested in connecting visual representations with robot actions and eval
 
 <div class="news-list" markdown="1">
 
-- **2026.11** — Our preprint [GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation](https://arxiv.org/abs/2611.35867) is available on arXiv.
-- **2026.11** — Our collaborative work [TCP4D](https://arxiv.org/abs/2611.23143), a unified tool-center-point tracking and generation model, is available as a preprint.
-- **2025.09** — Started my master's studies at Beijing Institute of Technology.
+*2026.11.26 🎉* We officially released "*[GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation](https://arxiv.org/abs/2611.35867)*", a lightweight framework for bringing geometric priors to real-time robot manipulation. Check out the [paper](https://arxiv.org/abs/2611.35867) and [video](resources/videos/GeoAlign.mp4)!
+*2026.11 🎉* In collaboration with Haosong Peng and our co-authors, we released "*[TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation](https://arxiv.org/abs/2611.23143)*". Explore the [project page](https://livioni.github.io/TCP4D/), [code](https://github.com/Livioni/TCP4D), and [models](https://huggingface.co/collections/HarrisonPENG/tcp-4d-models)!
+*2025.09* Started my master's studies at the School of Automation, Beijing Institute of Technology.
 
 </div>
 
@@ -86,22 +82,6 @@ Haosong Peng\*, <strong><u>Xiangyang Liu</u></strong>\*, Zhengshen Zhang, Yunfen
 </nav>
 
 </div></div>
-
-<span class="anchor" id="experience"></span>
-
-# 💻 Research Experience
-
-<div class="timeline-list" markdown="1">
-
-**2026.09 – Present · TCP4D — Tool-Center-Point Tracking & Generation**
-
-Co-first-author research on recovering TCP poses and gripper states from monocular RGB video and predicting future trajectories. Work includes sparse TCP-query decoding, rigid-body pose supervision, and cross-embodiment data augmentation using URDF, inverse kinematics, and segmentation.
-
-**2026.05 – 2026.09 · GeoAlign — Geometric Priors for Manipulation**
-
-Co-first-author research on distilling VGGT features into a lightweight geometry tokenizer and fusing geometric and semantic representations with Dual-Gated Cross-Attention. Evaluated on RoboTwin tasks and real-world bimanual manipulation, with a focus on real-time deployment using RGB observations.
-
-</div>
 
 <span class="anchor" id="internships"></span>
 
