@@ -10,9 +10,9 @@ redirect_from:
 
 # 👨‍🎓 About Me
 
-<div class="about-summary" markdown="1">
+<div class="profile-introduction" markdown="1">
 
-I am currently a master's student at the School of Automation, [Beijing Institute of Technology](https://www.bit.edu.cn/), supervised by [Prof. Yufeng Zhan](https://ray-zhan.github.io/). Before that, I received my B.Eng. degree in Artificial Intelligence from [Shandong University](https://www.sdu.edu.cn/). My research interests include **Embodied Intelligence, Robotic Manipulation, and 3D Vision**.
+I am currently a master's student at the School of Automation, [Beijing Institute of Technology](https://www.bit.edu.cn/), supervised by [Prof. Yufeng Zhan](https://ray-zhan.github.io/). Before that, I received my B.Eng. degree in Artificial Intelligence from [Shandong University](https://www.sdu.edu.cn/). My research interests include Embodied Intelligence, Robotic Manipulation, and 3D Vision.
 
 </div>
 
@@ -23,7 +23,9 @@ I am currently a master's student at the School of Automation, [Beijing Institut
 <div class="news-list" markdown="1">
 
 *2026.11.26 🎉* We officially released "*[GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation](https://arxiv.org/abs/2611.35867)*", a lightweight framework for bringing geometric priors to real-time robot manipulation. Check out the [paper](https://arxiv.org/abs/2611.35867) and [video](resources/videos/GeoAlign.mp4)!
+
 *2026.11 🎉* We released "*[TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation](https://arxiv.org/abs/2611.23143)*". Explore the [project page](https://livioni.github.io/TCP4D/), [code](https://github.com/Livioni/TCP4D), and [models](https://huggingface.co/collections/HarrisonPENG/tcp-4d-models)!
+
 *2025.09* Started my master's studies at the School of Automation, Beijing Institute of Technology.
 
 </div>
