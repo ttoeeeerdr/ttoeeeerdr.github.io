@@ -62,7 +62,7 @@ I am currently a master's student at the School of Automation, [Beijing Institut
 ---
 
 <nav class="paper-links" aria-label="Paper resources">
-<a class="paper-link" href="https://arxiv.org/abs/2611.35867" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-alt" aria-hidden="true"></i><span>Paper</span></a><a class="paper-link" href="https://arxiv.org/pdf/2611.35867" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>PDF</span></a><a class="paper-link" href="resources/videos/GeoAlign.mp4" target="_blank" rel="noopener noreferrer"><i class="fas fa-play-circle" aria-hidden="true"></i><span>Video</span></a>
+<a class="paper-link" href="https://arxiv.org/abs/2611.35867" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-alt" aria-hidden="true"></i><span>Paper</span></a><a class="paper-link" href="https://arxiv.org/pdf/2611.35867" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>PDF</span></a><a class="paper-link" href="resources/videos/GeoAlign.mp4" target="_blank" rel="noopener noreferrer"><i class="fas fa-play-circle" aria-hidden="true"></i><span>Video</span></a><a class="paper-link" href="/GeoAlign/" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe" aria-hidden="true"></i><span>Homepage</span></a>
 </nav>
 
 </div></div>
