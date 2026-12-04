@@ -22,7 +22,7 @@ I am currently a master's student at the School of Automation, [Beijing Institut
 
 <div class="news-list" markdown="1">
 
-*2026.11.26 🎉* We officially released "*[GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation](https://arxiv.org/abs/2611.35867)*", a lightweight framework for bringing geometric priors to real-time robot manipulation. Check out the [paper](https://arxiv.org/abs/2611.35867) and [video](resources/videos/GeoAlign.mp4)!
+*2026.11.26 🎉* We officially released "*[GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation](https://arxiv.org/abs/2611.35867)*", a lightweight framework for bringing geometric priors to real-time robot manipulation. Check out the [paper](https://arxiv.org/abs/2611.35867) and [video](/GeoAlign/assets/GeoAlign_Introduction_with_latency.mp4)!
 
 *2026.11 🎉* We released "*[TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation](https://arxiv.org/abs/2611.23143)*". Explore the [project page](https://livioni.github.io/TCP4D/), [code](https://github.com/Livioni/TCP4D), and [models](https://huggingface.co/collections/HarrisonPENG/tcp-4d-models)!
 
@@ -50,7 +50,7 @@ I am currently a master's student at the School of Automation, [Beijing Institut
 ### Selected Papers
 
 <div class="paper-box">
-<div class="paper-box-image"><div class="paper-media-frame"><div class="badge">arXiv · 2026</div><video class="paper-media" autoplay muted loop playsinline controls preload="metadata" poster="images/geoalign-summary.svg" aria-label="GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation video"><source src="resources/videos/GeoAlign.mp4" type="video/mp4"></video></div></div>
+<div class="paper-box-image"><div class="paper-media-frame"><div class="badge">arXiv · 2026</div><video class="paper-media" autoplay muted loop playsinline controls preload="metadata" poster="images/geoalign-summary.svg" aria-label="GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation video"><source src="/GeoAlign/assets/GeoAlign_Introduction_with_latency.mp4" type="video/mp4"></video></div></div>
 <div class="paper-box-text" markdown="1">
 
 **[GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation](https://arxiv.org/abs/2611.35867)**
@@ -62,7 +62,7 @@ I am currently a master's student at the School of Automation, [Beijing Institut
 ---
 
 <nav class="paper-links" aria-label="Paper resources">
-<a class="paper-link" href="https://arxiv.org/abs/2611.35867" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-alt" aria-hidden="true"></i><span>Paper</span></a><a class="paper-link" href="https://arxiv.org/pdf/2611.35867" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>PDF</span></a><a class="paper-link" href="resources/videos/GeoAlign.mp4" target="_blank" rel="noopener noreferrer"><i class="fas fa-play-circle" aria-hidden="true"></i><span>Video</span></a><a class="paper-link" href="/GeoAlign/" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe" aria-hidden="true"></i><span>Homepage</span></a>
+<a class="paper-link" href="https://arxiv.org/abs/2611.35867" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-alt" aria-hidden="true"></i><span>Paper</span></a><a class="paper-link" href="https://arxiv.org/pdf/2611.35867" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>PDF</span></a><a class="paper-link" href="/GeoAlign/assets/GeoAlign_Introduction_with_latency.mp4" target="_blank" rel="noopener noreferrer"><i class="fas fa-play-circle" aria-hidden="true"></i><span>Video</span></a><a class="paper-link" href="/GeoAlign/" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe" aria-hidden="true"></i><span>Homepage</span></a>
 </nav>
 
 </div></div>
